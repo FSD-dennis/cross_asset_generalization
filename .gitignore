@@ -1,7 +1,8 @@
 .venv/
 
 # Outputs (generated at runtime)
-outputs/
+outputs/data
+outputs/models
 
 # IDE
 .idea/
