@@ -1,0 +1,15 @@
+.venv/
+
+# Outputs (generated at runtime)
+outputs/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+**/**/__pycache__/
+**/__pycache__/
